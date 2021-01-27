@@ -1,0 +1,1 @@
+GitMusicScore was created in 1989 by Lester Kavenka
